@@ -1,10 +1,8 @@
 # Changelog
 
-## 0.2.0 - 2026-12-21
-- Added FNV-1a 32-bit checksums to WAL records with automatic corruption detection and recovery on replay.
-- Upgraded `TcpServer` to spawn concurrent worker threads per client connection.
-- Added `INCR`, `DECR`, `MSET`, `MGET`, and ordered prefix `SCAN` commands.
-- Expanded test suite to 6 suites including WAL corruption recovery.
-
 ## 0.1.0 - 2026-12-21
-- Initial release with Skip List, WAL, TTL expiration, TCP server, tests, and benchmarks.
+- Implemented probabilistic Skip List (`skiplist.hpp`).
+- Implemented append-only Write-Ahead Log with replay and compaction (`wal.hpp`).
+- Implemented thread-safe `KVStore` with millisecond TTL expiration (`store.hpp`).
+- Implemented cross-platform POSIX/Winsock2 TCP line-protocol server (`server.hpp`).
+- Added unit tests, benchmark suite, CMake/Makefile builds, and GitHub Actions CI.
