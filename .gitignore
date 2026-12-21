@@ -4,8 +4,8 @@ build/
 *.out
 *.wal
 *.wal.tmp
-simex_kv
-test_kv
-bench_kv
+/simex_kv
+/test_kv
+/bench_kv
 .DS_Store
 Thumbs.db
